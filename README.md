@@ -4,10 +4,13 @@ Send unhandled exceptions from your Laravel application to NoPanic.
 
 ## Requirements
 
+* A NoPanic account and a project on [nopanic.app](https://nopanic.app)
 * PHP 8.2 or higher
 * Laravel 11, 12 or 13
 
 ## Installation
+
+Before you install the package, [create an account on nopanic.app](https://nopanic.app/register) and add a project for your application. The project page shows the project key you need below.
 
 ```bash
 composer require nopanic/laravel
